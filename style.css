@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #0f172a; /* dark blue */
+  color: #e5e7eb;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: #020617;
+}
+
+.logo {
+  color: #38bdf8;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav ul li a {
+  color: #e5e7eb;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav ul li a:hover {
+  color: #38bdf8;
+}
+
+.resume-btn {
+  background: #38bdf8;
+  color: #020617;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* HERO SECTION */
+.hero {
+  display: flex;
+  gap: 80px;
+  padding: 70px 50px;
+  align-items: center;
+}
+
+.hero-image img {
+  width: 320px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.hero-text h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.hero-text span {
+  color: #38bdf8;
+}
+
+.hero-text h3 {
+  color: #94a3b8;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  max-width: 480px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.contact-btn {
+  background: #38bdf8;
+  color: #020617;
+  padding: 12px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* SKILLS */
+.skills, .projects, .contact {
+  padding: 60px 50px;
+}
+
+.skills h2,
+.projects h2,
+.contact h2 {
+  margin-bottom: 25px;
+  color: #38bdf8;
+}
+
+.skill-box span {
+  background: #020617;
+  padding: 10px 16px;
+  margin: 8px;
+  display: inline-block;
+  border-radius: 6px;
+  border: 1px solid #1e293b;
+}
+
+/* PROJECTS */
+.project-card {
+  background: #020617;
+  padding: 22px;
+  border-radius: 10px;
+  margin: 15px 0;
+  border-left: 4px solid #38bdf8;
+}
+
+/* FOOTER */
+footer {
+  background: #020617;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+  font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+}
